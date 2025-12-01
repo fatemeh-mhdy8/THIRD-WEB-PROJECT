@@ -1,0 +1,9 @@
+@font-face {
+    font-family: 'Far.Homa';
+    src: url('FarHoma.woff2') format('woff2'),
+        url('FarHoma.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
